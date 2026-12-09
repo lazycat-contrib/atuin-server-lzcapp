@@ -14,8 +14,8 @@ application:
 services:
   atuin:
     # ghcr.io/atuinsh/atuin:18.16.1
-    # upstream: ghcr.io/atuinsh/atuin:18.26.0
-    image: registry.lazycat.cloud/czyt/atuinsh/atuin:26d3556a62e6b46f
+    # upstream: ghcr.io/atuinsh/atuin:18.27.0
+    image: registry.lazycat.cloud/czyt/atuinsh/atuin:bcc11a28668bb52c
     user: root
     command: start
     environment:
